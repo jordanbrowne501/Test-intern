@@ -72,9 +72,9 @@
   <nav aria-label="Main navigation">
     <a href="index.html">Home</a>
     <a href="book-now.html" class="active" aria-current="page">Bookings</a>
-    <a href="blog.html">Blog</a>
-    <a href="contact.html">Contact</a>
-    <a href="events.html">Events</a>
+    <a href="#">Blog</a>
+    <a href="#">Contact</a>
+    <a href="#">Events</a>
     <a href="locations.html">Locations</a>
     <a class="btn-book-now" href="book-now.html">Book Now</a>
   </nav>
@@ -149,33 +149,12 @@
         <form id="bookingForm" action="#" method="post">
           <label for="suite">Choose your suite</label>
           <select id="suite" name="suite">
-            <option value="97" data-name="Willoughby Photography Studio" data-detail="Dec 3, 2026, 10:00 AM – Dec 3, 2026, 6:00 PM" data-days="Mon - Wed" data-hours="10:00 AM - 6:00 PM">Willoughby Photography Studio — $97 for 5 hours, Mon - Wed, max 1</option>
-            <option value="97" data-name="Willoughby Suite B4" data-detail="Dec 3, 2026, 10:00 AM – Dec 3, 2026, 6:00 PM" data-days="Mon - Wed" data-hours="10:00 AM - 6:00 PM">Willoughby Suite B4 — $97/day, max 2</option>
-            <option value="97" data-name="Willoughby Suite B8" data-detail="Dec 3, 2026, 10:00 AM – Dec 3, 2026, 6:00 PM" data-days="Mon - Wed" data-hours="10:00 AM - 6:00 PM">Willoughby Suite B8 — $97/day, max 1</option>
-            <option value="97" data-name="Flatbush Flex Space Suite T" data-detail="Dec 3, 2026, 10:00 AM – Dec 3, 2026, 6:00 PM" data-days="Mon - Wed" data-hours="10:00 AM - 6:00 PM" selected>Flatbush Flex Space Suite T — $97/day, 10:00 AM - 6:00 PM, Mon - Wed, has a sink, max 1</option>
-            <option value="97" data-name="Flatbush Flex Space Suite Y" data-detail="Dec 3, 2026, 10:00 AM – Dec 3, 2026, 6:00 PM" data-days="Mon - Wed" data-hours="10:00 AM - 6:00 PM">Flatbush Flex Space Suite Y — $97/day, 10:00 AM - 6:00 PM, Mon - Wed, no sink, max 2</option>
+            <option value="97" data-name="Willoughby Photography Studio" data-detail="Dec 3, 2026, 10:00 AM – Dec 3, 2026, 6:00 PM">Willoughby Photography Studio — $97 for 5 hours, Mon - Wed, max 1</option>
+            <option value="97" data-name="Willoughby Suite B4" data-detail="Dec 3, 2026, 10:00 AM – Dec 3, 2026, 6:00 PM">Willoughby Suite B4 — $97/day, max 2</option>
+            <option value="97" data-name="Willoughby Suite B8" data-detail="Dec 3, 2026, 10:00 AM – Dec 3, 2026, 6:00 PM">Willoughby Suite B8 — $97/day, max 1</option>
+            <option value="97" data-name="Flatbush Flex Space Suite T" data-detail="Dec 3, 2026, 10:00 AM – Dec 3, 2026, 6:00 PM" selected>Flatbush Flex Space Suite T — $97/day, 10:00 AM - 6:00 PM, Mon - Wed, has a sink, max 1</option>
+            <option value="97" data-name="Flatbush Flex Space Suite Y" data-detail="Dec 3, 2026, 10:00 AM – Dec 3, 2026, 6:00 PM">Flatbush Flex Space Suite Y — $97/day, 10:00 AM - 6:00 PM, Mon - Wed, no sink, max 2</option>
           </select>
-
-          <h2 style="margin-top:28px;">Pick your date and time</h2>
-          <p class="hint" id="suiteHours">Flatbush Flex Space Suite T is available Mon - Wed, 10:00 AM - 6:00 PM.</p>
-          <label for="fromDate">From date *</label>
-          <input id="fromDate" name="fromDate" type="date" min="2026-12-02" value="2026-12-03" required>
-          <label for="toDate">To date *</label>
-          <input id="toDate" name="toDate" type="date" min="2026-12-02" value="2026-12-03" required>
-          <label for="startTime">Start time *</label>
-          <select id="startTime" name="startTime">
-            <option value="10:00 AM" selected>10:00 AM</option>
-            <option value="11:00 AM">11:00 AM</option>
-            <option value="12:00 PM">12:00 PM</option>
-            <option value="1:00 PM">1:00 PM</option>
-            <option value="2:00 PM">2:00 PM</option>
-            <option value="3:00 PM">3:00 PM</option>
-            <option value="4:00 PM">4:00 PM</option>
-            <option value="5:00 PM">5:00 PM</option>
-          </select>
-          <p style="margin-top:16px;"><button class="btn-confirm" id="checkBtn" type="button" style="width:auto;padding:12px 22px;">Check Availability</button></p>
-          <p class="msg" id="availMsg" role="status"></p>
-          <p class="hint">Tours are separate: 30 minutes, Mon - Fri, 11:00 AM - 4:30 PM. <a href="contact.html">Book a tour</a></p>
           <label for="firstName">First Name</label>
           <input id="firstName" name="firstName" placeholder="First Name" autocomplete="given-name">
           <label for="lastName">Last Name</label>
@@ -237,7 +216,7 @@
   </div>
 </section>
 <footer>
-  <a href="index.html">Home</a> <a href="blog.html">Blog</a> <a href="#">Privacy Policy</a> <a href="#">Terms of Service</a> <a href="contact.html">Contact</a><br>
+  <a href="index.html">Home</a> <a href="#">Blog</a> <a href="#">Privacy Policy</a> <a href="#">Terms of Service</a> <a href="#">Contact</a><br>
   Email: <a href="mailto:Hi@NYBeautySuites.com">Hi@NYBeautySuites.com</a><br>
   © 2026, NY Beauty Suites
 </footer>
@@ -267,57 +246,12 @@ function money(n) { return "$" + n.toFixed(2); }
 function updateSuite() {
   const opt = suiteSelect.options[suiteSelect.selectedIndex];
   SUBTOTAL = parseFloat(opt.value);
-  document.getElementById("suiteHours").textContent = opt.dataset.name + " is available " + opt.dataset.days + ", " + opt.dataset.hours + ".";
   summarySuite.textContent = "1. " + opt.dataset.name;
   summaryPrice.textContent = money(SUBTOTAL).replace(".00", "");
   summaryDate.textContent = opt.dataset.detail;
   subtotalEl.textContent = money(SUBTOTAL);
   if (!appliedCode) { totalAmount.textContent = money(SUBTOTAL); finalTotalField.value = SUBTOTAL.toFixed(2); }
 }
-/* Availability — pick specific dates/times, check against the suite's published days/hours.
-   Live availability in WooCommerce is the source of truth; this check uses the
-   days/hours published on the live site: T/Y and the Photo Studio are Mon-Wed, 10am-6pm. */
-let bookingDays = 1;
-let availabilityChecked = false;
-function fmtDate(d) { return d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }); }
-function checkAvailability() {
-  const fromEl = document.getElementById("fromDate");
-  const toEl = document.getElementById("toDate");
-  const timeEl = document.getElementById("startTime");
-  const msg = document.getElementById("availMsg");
-  const opt = suiteSelect.options[suiteSelect.selectedIndex];
-  const from = new Date(fromEl.value + "T00:00:00");
-  const to = new Date(toEl.value + "T00:00:00");
-  if (!fromEl.value || !toEl.value || isNaN(from) || isNaN(to)) { msg.textContent = "Pick a From date and a To date first."; msg.className = "msg err"; availabilityChecked = false; return false; }
-  if (to < from) { msg.textContent = "To date must be on or after the From date."; msg.className = "msg err"; availabilityChecked = false; return false; }
-  // Note: the live site says Mon-Wed, 10am-6pm, but its own calendar actually
-  // allowed Suite T on Thu Dec 3 and Suite Y on Thu-Sat Dec 3-5, 2026 — so
-  // do NOT block other weekdays here. Flag it instead, and let WooCommerce
-  // be the source of truth for real availability.
-  const dow = from.getDay(); // 0 Sun, 1 Mon, 2 Tue, 3 Wed
-  const weekdayNote = (dow !== 1 && dow !== 2 && dow !== 3) ? " Note: this suite is usually Mon-Wed, 10am-6pm — the owner will confirm." : "";
-  bookingDays = Math.round((to - from) / 86400000) + 1;
-  SUBTOTAL = 97 * bookingDays;
-  const detail = fmtDate(from) + ", " + timeEl.value + " – " + fmtDate(to) + ", 6:00 PM";
-  summaryDate.textContent = detail;
-  summarySuite.textContent = bookingDays + " day" + (bookingDays > 1 ? "s" : "") + " · " + opt.dataset.name;
-  summaryPrice.textContent = money(SUBTOTAL).replace(".00", "");
-  subtotalEl.textContent = money(SUBTOTAL);
-  if (appliedCode) {
-    const discount = SUBTOTAL * 0.20;
-    discountAmount.textContent = "-" + money(discount);
-    totalAmount.textContent = money(SUBTOTAL - discount);
-    finalTotalField.value = (SUBTOTAL - discount).toFixed(2);
-  } else {
-    totalAmount.textContent = money(SUBTOTAL);
-    finalTotalField.value = SUBTOTAL.toFixed(2);
-  }
-  msg.textContent = "Available: " + fmtDate(from) + " to " + fmtDate(to) + " at " + timeEl.value + " — " + bookingDays + " day" + (bookingDays > 1 ? "s" : "") + ", " + money(SUBTOTAL) + " before any coupon." + weekdayNote;
-  msg.className = "msg ok";
-  availabilityChecked = true;
-  return true;
-}
-document.getElementById("checkBtn").addEventListener("click", checkAvailability);
 suiteSelect.addEventListener("change", updateSuite);
 document.querySelectorAll(".btn-view").forEach(function (btn) {
   btn.addEventListener("click", function () {
@@ -362,7 +296,6 @@ if (urlCode) { couponInput.value = urlCode; applyCoupon(urlCode); }
 confirmBtn.addEventListener("click", function () {
   const email = document.getElementById("email");
   const phone = document.getElementById("phone");
-  if (!availabilityChecked) { confirmMsg.textContent = "Pick your date and time and tap Check Availability first."; return; }
   if (!email.value || !phone.value) { confirmMsg.textContent = "Please add your email and phone before confirming."; return; }
   confirmMsg.textContent = appliedCode
     ? "Booking ready to confirm — " + appliedCode + " applied, total " + totalAmount.textContent + "."
