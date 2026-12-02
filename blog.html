@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog - NY Beauty Suites</title>
+<meta name="description" content="Stay in the Know. Read what NY Beauty Suites is up to.">
+<link rel="icon" href="images/favicon.png">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F5F5F5; color: #54595F; font-size: 16px; line-height: 1.6; }
+  header { background: #F5F5F5; text-align: center; padding: 20px 24px 12px; }
+  header img.logo { width: 220px; max-width: 80%; height: auto; }
+  nav { display: flex; align-items: center; justify-content: center; gap: 36px; flex-wrap: wrap; padding: 12px 24px 18px; background: #F5F5F5; }
+  nav a { color: #54595F; text-decoration: none; font-size: 17px; font-weight: 500; }
+  nav a.active { color: #B14FC5; border-bottom: 2px solid #B14FC5; padding-bottom: 4px; }
+  .btn-book-now { background: #B14FC5; color: #fff; border: none; border-radius: 25px; padding: 10px 20px; font-size: 15px; font-weight: 400; cursor: pointer; text-decoration: none; }
+  h1, h2, h3 { color: #101820; font-weight: 400; }
+  h2 { font-size: 27px; }
+  .wrap { max-width: 1156px; margin: 0 auto; padding: 32px 24px 48px; }
+  .intro { text-align: center; max-width: 720px; margin: 0 auto 32px; }
+  .posts { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  @media (max-width: 800px) { .posts { grid-template-columns: 1fr; } nav { gap: 18px; } }
+  .post { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; overflow: hidden; }
+  .post img { width: 100%; height: 200px; object-fit: cover; display: block; }
+  .post-body { padding: 20px; }
+  .post-body h3 { font-size: 20px; margin: 0 0 8px; }
+  .date { font-size: 14px; color: #6b7280; }
+  .btn { display: inline-block; background: #2970FF; color: #fff; text-decoration: none; border-radius: 25px; padding: 10px 20px; font-size: 15px; }
+  .footer-locations { background: #101820; color: #fff; padding: 32px 24px; }
+  .footer-locations-inner { max-width: 1156px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  @media (max-width: 800px) { .footer-locations-inner { grid-template-columns: 1fr; } }
+  .footer-locations img { width: 150px; height: 150px; object-fit: cover; }
+  .footer-locations p { color: #fff; }
+  footer { background: #F5F5F5; text-align: center; padding: 24px; font-size: 14px; color: #54595F; line-height: 1.8; }
+  footer a { color: #54595F; text-decoration: none; margin: 0 8px; }
+</style>
+</head>
+<body>
+<header>
+  <img class="logo" src="images/logo.svg" alt="NY Beauty Suites">
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="book-now.html">Bookings</a>
+    <a href="blog.html" class="active" aria-current="page">Blog</a>
+    <a href="contact.html">Contact</a>
+    <a href="events.html">Events</a>
+    <a href="locations.html">Locations</a>
+    <a class="btn-book-now" href="book-now.html">Book Now</a>
+  </nav>
+</header>
+<main class="wrap">
+  <div class="intro">
+    <h1>Stay in the Know</h1>
+    <p>Read what NY Beauty Suites is up to.</p>
+  </div>
+  <div class="posts">
+    <article class="post">
+      <img src="images/suites-hour.jpg" alt="NY Beauty Suites">
+      <div class="post-body">
+        <p class="date">July 2, 2026</p>
+        <h3>The 7 Questions We Get Asked Most About NYBeautySuites</h3>
+        <p>If you've discovered NY Beauty Suites, you might think we're simply a salon suite company. That's one of the biggest misconceptions about what we do. We're actually building a workspace innovation ecosystem where entrepreneurs, students, schools, employers, and community partners come together to learn, earn, and grow.</p>
+      </div>
+    </article>
+    <article class="post">
+      <img src="images/get-listed.jpg" alt="Supporting the mental wellness of beautypreneurs">
+      <div class="post-body">
+        <p class="date">May 20, 2026</p>
+        <h3>Beyond Beauty: Supporting the Mental Wellness of Beautypreneurs</h3>
+        <p>Beauty is more than what we see, it's also how we care for what's unseen. NY Beauty Suites is proud to sponsor the Global Shapers So Fresh and So Green project to create 500 mental health first aid kits for Beautypreneurs.</p>
+      </div>
+    </article>
+    <article class="post">
+      <img src="images/hero-space.jpg" alt="Thinking about a salon suite">
+      <div class="post-body">
+        <p class="date">February 8, 2026</p>
+        <h3>Thinking About a Salon Suite? Here's How to Know If Your Client Base Is Ready</h3>
+        <p>Signing a salon suite lease can feel like the "I made it" moment. A real address. A real door. A real next level. But here's the truth most people won't tell you: A suite won't fix an unready business — it will expose it.</p>
+      </div>
+    </article>
+    <article class="post">
+      <img src="images/suites-day.jpg" alt="Introducing FLEX by NYBeauty Suites">
+      <div class="post-body">
+        <p class="date">June 2, 2025</p>
+        <h3>Introducing FLEX by NYBeauty Suites – Built for Beautypreneurs Who Need Room to Grow</h3>
+        <p>Let's be real: not every beauty pro starts with a full book of clients and a thousand-square-foot studio. Most of us? We're squeezing in appointments after our 9-5. We're filming content in the one corner of our apartment that kind of looks clean.</p>
+      </div>
+    </article>
+    <article class="post">
+      <img src="images/how-studio.jpg" alt="Self Care Sunday">
+      <div class="post-body">
+        <p class="date">July 27, 2024</p>
+        <h3>Self Care Sunday: A Wellness Experience at NYBeautysuites</h3>
+        <p>Save the Date: Unwind and Rejuvenate at the 2nd Annual Self Care Sunday. We are beyond thrilled to announce our 2nd Annual Self Care Sunday, co-organized with LuxeBeauty and Curly Code.</p>
+      </div>
+    </article>
+    <article class="post">
+      <img src="images/suites-month.jpg" alt="NY Beauty Suites">
+      <div class="post-body">
+        <h3>Follow Us</h3>
+        <p>Follow NY Beauty Suites on Instagram, Facebook, Twitter and YouTube for the latest suites, events and community news.</p>
+        <p><a class="btn" href="book-now.html">Book a Suite — From $97/day</a></p>
+      </div>
+    </article>
+  </div>
+</main>
+<section class="footer-locations">
+  <div class="footer-locations-inner">
+    <div><img src="images/downtown-thumb.jpeg" alt="Downtown Brooklyn"><p><strong>Downtown Brooklyn</strong><br>81 Willoughby St, Brooklyn, NY 11201</p></div>
+    <div><img src="images/prospect-thumb.png" alt="Prospect Lefferts Gardens"><p><strong>Prospect Lefferts Gardens</strong><br>495 Flatbush Avenue, Brooklyn, NY 11225</p></div>
+  </div>
+</section>
+<footer>
+  <a href="index.html">Home</a> <a href="blog.html">Blog</a> <a href="#">Privacy Policy</a> <a href="#">Terms of Service</a> <a href="contact.html">Contact</a><br>
+  Email: <a href="mailto:Hi@NYBeautySuites.com">Hi@NYBeautySuites.com</a><br>
+  © 2026, NY Beauty Suites
+</footer>
+</body>
+</html>

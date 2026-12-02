@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - NY Beauty Suites</title>
+<meta name="description" content="Contact NY Beauty Suites. Email Hi@NYBeautySuites.com. Visit us in Downtown Brooklyn or Prospect Lefferts Gardens.">
+<link rel="icon" href="images/favicon.png">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F5F5F5; color: #54595F; font-size: 16px; line-height: 1.6; }
+  header { background: #F5F5F5; text-align: center; padding: 20px 24px 12px; }
+  header img.logo { width: 220px; max-width: 80%; height: auto; }
+  nav { display: flex; align-items: center; justify-content: center; gap: 36px; flex-wrap: wrap; padding: 12px 24px 18px; background: #F5F5F5; }
+  nav a { color: #54595F; text-decoration: none; font-size: 17px; font-weight: 500; }
+  nav a.active { color: #B14FC5; border-bottom: 2px solid #B14FC5; padding-bottom: 4px; }
+  .btn-book-now { background: #B14FC5; color: #fff; border: none; border-radius: 25px; padding: 10px 20px; font-size: 15px; font-weight: 400; cursor: pointer; text-decoration: none; }
+  h1, h2 { color: #101820; font-weight: 400; }
+  h2 { font-size: 27px; }
+  .wrap { max-width: 1156px; margin: 0 auto; padding: 32px 24px 48px; }
+  .grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 48px; }
+  @media (max-width: 800px) { .grid { grid-template-columns: 1fr; } nav { gap: 18px; } }
+  .card { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 28px; }
+  label { display: block; font-size: 16px; margin: 22px 0 8px; color: #101820; }
+  input, select, textarea { width: 100%; padding: 13px 14px; font-size: 16px; border: 1px solid #cbd5e1; border-radius: 6px; background: #fff; color: #101820; font-family: inherit; }
+  input:focus, select:focus, textarea:focus { outline: 2px solid #B14FC5; outline-offset: 1px; }
+  .btn { display: inline-block; background: #2970FF; color: #fff; border: none; border-radius: 25px; padding: 12px 22px; font-size: 15px; cursor: pointer; margin-top: 20px; }
+  .btn-purple { display: inline-block; background: #B14FC5; color: #fff; text-decoration: none; border-radius: 25px; padding: 10px 20px; font-size: 15px; }
+  .footer-locations { background: #101820; color: #fff; padding: 32px 24px; }
+  .footer-locations-inner { max-width: 1156px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  @media (max-width: 800px) { .footer-locations-inner { grid-template-columns: 1fr; } }
+  .footer-locations img { width: 150px; height: 150px; object-fit: cover; }
+  .footer-locations p { color: #fff; }
+  footer { background: #F5F5F5; text-align: center; padding: 24px; font-size: 14px; color: #54595F; line-height: 1.8; }
+  footer a { color: #54595F; text-decoration: none; margin: 0 8px; }
+</style>
+</head>
+<body>
+<header>
+  <img class="logo" src="images/logo.svg" alt="NY Beauty Suites">
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="book-now.html">Bookings</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html" class="active" aria-current="page">Contact</a>
+    <a href="events.html">Events</a>
+    <a href="locations.html">Locations</a>
+    <a class="btn-book-now" href="book-now.html">Book Now</a>
+  </nav>
+</header>
+<main class="wrap">
+  <h1>Contact</h1>
+  <div class="grid">
+    <section class="card">
+      <h2>Send us a message</h2>
+      <form action="#" method="post">
+        <label for="firstName">First Name</label>
+        <input id="firstName" name="firstName" placeholder="First Name" autocomplete="given-name">
+        <label for="lastName">Last Name</label>
+        <input id="lastName" name="lastName" placeholder="Last Name" autocomplete="family-name">
+        <label for="email">Email *</label>
+        <input id="email" name="email" type="email" placeholder="Email" required autocomplete="email">
+        <label for="phone">Phone *</label>
+        <input id="phone" name="phone" type="tel" placeholder="Phone" required autocomplete="tel">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="How can we help?"></textarea>
+        <button class="btn" type="submit">Send Message</button>
+      </form>
+    </section>
+    <aside class="card">
+      <h2>Visit us</h2>
+      <p><strong>Downtown Brooklyn</strong><br>81 Willoughby St, Brooklyn, NY 11201<br>Subway A C F R, 2 3</p>
+      <p><a href="https://www.google.com/maps/search/?api=1&amp;query=81+Willoughby+St+Brooklyn+NY+11201" target="_blank" rel="noopener">Get Directions</a></p>
+      <p><strong>Prospect Lefferts Gardens</strong><br>495 Flatbush Avenue, Brooklyn, NY 11225<br>Subway B Q S Prospect Park</p>
+      <p><a href="https://www.google.com/maps/search/?api=1&amp;query=495+Flatbush+Ave+Brooklyn+NY+11225" target="_blank" rel="noopener">Get Directions</a></p>
+      <p><strong>Email</strong><br><a href="mailto:Hi@NYBeautySuites.com">Hi@NYBeautySuites.com</a></p>
+      <p><strong>Phone</strong><br>[TO CONFIRM — no phone number was published on the live site]</p>
+      <p><strong>Tours</strong><br>30 minutes, Mon - Fri, 11:00 AM - 4:30 PM</p>
+      <p><a class="btn-purple" href="book-now.html">Book Now</a></p>
+    </aside>
+  </div>
+</main>
+<section class="footer-locations">
+  <div class="footer-locations-inner">
+    <div><img src="images/downtown-thumb.jpeg" alt="Downtown Brooklyn"><p><strong>Downtown Brooklyn</strong><br>81 Willoughby St, Brooklyn, NY 11201</p></div>
+    <div><img src="images/prospect-thumb.png" alt="Prospect Lefferts Gardens"><p><strong>Prospect Lefferts Gardens</strong><br>495 Flatbush Avenue, Brooklyn, NY 11225</p></div>
+  </div>
+</section>
+<footer>
+  <a href="index.html">Home</a> <a href="blog.html">Blog</a> <a href="#">Privacy Policy</a> <a href="#">Terms of Service</a> <a href="contact.html">Contact</a><br>
+  Email: <a href="mailto:Hi@NYBeautySuites.com">Hi@NYBeautySuites.com</a><br>
+  © 2026, NY Beauty Suites
+</footer>
+</body>
+</html>

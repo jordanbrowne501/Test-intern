@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NYBeautySuites | Community-Powered Hub for Business, Learning &amp; Growth</title>
+<meta name="description" content="Let us help you build a beauty legacy. Located in Central Brooklyn's #1 coworking space, NYBeauty Suites is the first flexible workspace for state licensed and insured beauty professionals in New York City.">
+<link rel="icon" href="images/favicon.png">
+<style>
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: #F5F5F5; color: #54595F; font-size: 16px; line-height: 1.6; }
+  /* Header — exact live site: #F5F5F5, logo centred, nav centred below it */
+  header { background: #F5F5F5; text-align: center; padding: 20px 24px 12px; }
+  header img.logo { width: 220px; max-width: 80%; height: auto; }
+  nav { display: flex; align-items: center; justify-content: center; gap: 36px; flex-wrap: wrap; padding: 12px 24px 18px; background: #F5F5F5; }
+  nav a { color: #54595F; text-decoration: none; font-size: 17px; font-weight: 500; }
+  nav a.active { color: #B14FC5; border-bottom: 2px solid #B14FC5; padding-bottom: 4px; }
+  .btn-book-now { background: #B14FC5; color: #fff; border: none; border-radius: 25px; padding: 10px 20px; font-size: 15px; font-weight: 400; cursor: pointer; text-decoration: none; }
+  h1, h2, h3 { color: #101820; font-weight: 400; }
+  h2 { font-size: 27px; }
+  h3 { font-size: 18px; }
+  /* Hero — exact live site: nybeautysuites-space.jpg, min-height 406px, fixed, bottom centre, cover */
+  .hero { background: url("images/hero-space.jpg") bottom center / cover fixed; min-height: 406px; position: relative; display: flex; align-items: flex-end; justify-content: center; }
+  .hero-box { background: #B14FC5; color: #fff; text-align: center; padding: 40px 48px 56px; margin: 0 24px; position: relative; max-width: 720px; transform: translateY(50%); }
+  .hero-box::after { content: ""; position: absolute; left: 2rem; top: 2rem; width: calc(100% - 4rem); height: calc(100% - 4rem); border: 2px solid #000; pointer-events: none; }
+  .hero-box h1 { color: #fff; font-size: 32px; margin: 0; }
+  .hero-box h1 s { text-decoration: none; position: relative; }
+  .hero-box h1 s::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; border-top: 5px solid #fff; border-radius: 50%; }
+  .btn-tour { background: #101820; color: #fff; border: none; border-radius: 25px; padding: 10px 20px; font-size: 15px; text-decoration: none; display: inline-block; margin-top: 20px; position: relative; z-index: 1; }
+  .wrap { max-width: 1156px; margin: 0 auto; padding: 0 24px; }
+  .intro { text-align: center; padding: 90px 24px 32px; max-width: 800px; margin: 0 auto; }
+  .divider { width: 60px; height: 2px; background: #101820; margin: 16px auto; }
+  /* Purple 3-card section — exact live site: #B14FC5, diagonal stripe, black-bordered photos, white outline buttons */
+  .purple-section { background: #B14FC5 url("images/diagonal.svg") center left / auto no-repeat; padding: 48px 24px; }
+  .purple-section h2 { color: #fff; text-align: center; }
+  .cards { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px; max-width: 1156px; margin: 24px auto 0; }
+  @media (max-width: 800px) { .cards { grid-template-columns: 1fr; } nav { gap: 18px; } }
+  .card { text-align: center; }
+  .card img { width: 100%; height: auto; border: 2px solid #000; display: block; }
+  .card h3 { color: #fff; font-size: 16px; }
+  .card p { color: #fff; font-size: 14px; }
+  .btn-outline { display: inline-block; background: transparent; color: #fff; border: 2px solid #fff; border-radius: 4px; padding: 10px 20px; font-size: 15px; text-decoration: none; }
+  /* How it works — exact live site: new-studio.jpg, dark overlay 0.72, white text, purple numbered circles */
+  .how { background: url("images/how-studio.jpg") center / cover fixed; padding: 60px 24px; position: relative; }
+  .how::before { content: ""; position: absolute; inset: 0; background: #101820; opacity: 0.72; }
+  .how-inner { position: relative; max-width: 1156px; margin: 0 auto; text-align: center; color: #fff; }
+  .how-inner h2 { color: #fff; }
+  .steps { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px; margin-top: 24px; }
+  @media (max-width: 800px) { .steps { grid-template-columns: 1fr; } }
+  .step-num { display: inline-block; background: #B14FC5; color: #fff; width: 48px; height: 48px; line-height: 48px; border-radius: 50%; font-size: 20px; }
+  /* Health & Safety — exact live site: 6 SVG icons in a row */
+  .health { background: #F5F5F5; text-align: center; padding: 48px 24px; }
+  .health .divider { background: #101820; }
+  .icons { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; max-width: 1156px; margin: 24px auto 0; }
+  @media (max-width: 800px) { .icons { grid-template-columns: repeat(3, 1fr); } }
+  .icons img { width: 80px; height: 80px; }
+  .icons p { font-size: 14px; color: #54595F; }
+  /* Future — exact live site: dark #101820 section, purple-bordered cards */
+  .future { background: #101820; color: #fff; padding: 48px 24px; }
+  .future h2 { color: #fff; text-align: center; }
+  .future p { color: #fff; text-align: center; max-width: 800px; margin: 0 auto; }
+  .future-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 1156px; margin: 32px auto 0; }
+  @media (max-width: 800px) { .future-cards { grid-template-columns: 1fr; } }
+  .future-card { border: 2px solid #B14FC5; }
+  .future-card img { width: 100%; height: auto; display: block; }
+  .future-card h3, .future-card p { color: #fff; padding: 0 20px; text-align: left; }
+  .price { font-size: 18px; font-weight: 700; color: #101820; }
+  .btn { display: inline-block; background: #2970FF; color: #fff; text-decoration: none; border-radius: 25px; padding: 10px 20px; font-size: 15px; font-weight: 400; }
+  /* Footer — exact live site: dark #101820 Locations bar, then #F5F5F5 footer */
+  .footer-locations { background: #101820; color: #fff; padding: 32px 24px; }
+  .footer-locations-inner { max-width: 1156px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  @media (max-width: 800px) { .footer-locations-inner { grid-template-columns: 1fr; } }
+  .footer-locations img { width: 150px; height: 150px; object-fit: cover; }
+  .footer-locations p { color: #fff; }
+  footer { background: #F5F5F5; text-align: center; padding: 24px; font-size: 14px; color: #54595F; line-height: 1.8; }
+  footer a { color: #54595F; text-decoration: none; margin: 0 8px; }
+</style>
+</head>
+<body>
+<header>
+  <img class="logo" src="images/logo.svg" alt="NY Beauty Suites">
+  <nav aria-label="Main navigation">
+    <a href="index.html" class="active" aria-current="page">Home</a>
+    <a href="book-now.html">Bookings</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+    <a href="events.html">Events</a>
+    <a href="locations.html">Locations</a>
+    <a class="btn-book-now" href="book-now.html">Book Now</a>
+  </nav>
+</header>
+
+<section class="hero" aria-label="Salon interior">
+  <div class="hero-box">
+    <h1>Welcome to your new <s>out of</s> your home workspace?</h1>
+    <a class="btn-tour" href="https://go.beautysuites.com/widget/groups/book-a-tour-1" target="_blank" rel="noopener">Book a Tour</a>
+  </div>
+</section>
+
+<main>
+  <section class="intro">
+    <h2>Beauty Suites</h2>
+    <div class="divider"></div>
+    <p>Let us help you build a beauty legacy. Located in Central Brooklyn's #1 coworking space, NYBeauty Suites is the first flexible workspace for state licensed and insured beauty professionals in New York City.</p>
+  </section>
+
+  <section class="purple-section">
+    <h2>Beauty Suites</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="images/suites-hour.jpg" alt="Beauty suites by the hour">
+        <h3>Beauty suites by the hour</h3>
+        <p>On-Demand private suites available by the Hour - and everything you need to get the most out of your workday</p>
+        <p class="price" style="color:#fff;">From $97/day</p>
+        <a class="btn-outline" href="book-now.html">Book a Suite</a>
+      </div>
+      <div class="card">
+        <img src="images/suites-day.jpg" alt="Beauty suites by the day">
+        <h3>Beauty suites by the day</h3>
+        <p>Make the most of out of your schedule – our private beauty suites are available for rent on demand by the Day.</p>
+        <p class="price" style="color:#fff;">From $97/day</p>
+        <a class="btn-outline" href="book-now.html">Book a Suite</a>
+      </div>
+      <div class="card">
+        <img src="images/suites-month.jpg" alt="Beauty Suites by the month">
+        <h3>Beauty Suites by the month</h3>
+        <p>In search of a private suite designed with your beauty business in mind? Look no further. Our spacious workspaces may range in size, but they were all created for beautypreneurs, like you!</p>
+        <a class="btn-outline" href="contact.html">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="how">
+    <div class="how-inner">
+      <h2>How does NY Beauty Suites works?</h2>
+      <div class="steps">
+        <div><span class="step-num">1</span><p>Pick a day of week.</p></div>
+        <div><span class="step-num">2</span><p>Book private suites of your own with all the amenities - when you need it.</p></div>
+        <div><span class="step-num">3</span><p>Cancel within 48 hours if you need to.</p></div>
+      </div>
+      <p style="font-size:14px;">Step 3 is numbered 2 on the live site — fixed to 3 here.</p>
+    </div>
+  </section>
+
+  <section class="health">
+    <h2>Prioritizing Health &amp; Safety</h2>
+    <div class="divider"></div>
+    <div class="icons">
+      <div><img src="images/icon-cleaning.svg" alt="Increase Cleaning"><p>Increase Cleaning</p></div>
+      <div><img src="images/icon-sanitizing.svg" alt="Sanitizing Station"><p>Sanitizing Station</p></div>
+      <div><img src="images/icon-distancing.svg" alt="Social Distancing"><p>Social Distancing</p></div>
+      <div><img src="images/icon-hvac.svg" alt="HVAC system"><p>HVAC system</p></div>
+      <div><img src="images/icon-signage.svg" alt="Signage &amp; Policies"><p>Signage &amp; Policies</p></div>
+      <div><img src="images/icon-touchless.svg" alt="Touchless mobile access"><p>Touchless mobile access</p></div>
+    </div>
+  </section>
+
+  <section class="future">
+    <h2>The Future of Beauty is Here, when you need it.</h2>
+    <p>Stop by anytime for flexible access to our communal areas or private offices.</p>
+    <div class="future-cards">
+      <div class="future-card">
+        <img src="images/how-studio.jpg" alt="Hybrid, Virtual / Live Events">
+        <h3>Hybrid, Virtual /Live Events</h3>
+        <p>Socially distanced events where you can Meet, Learn, and Book services from your favorite small business Beautypreneurs – On the Spot!</p>
+      </div>
+      <div class="future-card">
+        <img src="images/get-listed.jpg" alt="Get Listed in our website Curated Directory">
+        <h3>Get Listed in our website Curated Directory</h3>
+        <p>Arranged by categories in our community and network, whether you offer skin care services, are a makeup artist or skin care, you will appear in our listings.</p>
+      </div>
+    </div>
+    <p style="margin-top:32px;"><a class="btn" href="book-now.html">Book Now — From $97/day</a></p>
+  </section>
+</main>
+
+<section class="footer-locations">
+  <div class="footer-locations-inner">
+    <div>
+      <img src="images/downtown-thumb.jpeg" alt="Downtown Brooklyn">
+      <p><strong>Downtown Brooklyn</strong><br>81 Willoughby St, Brooklyn, NY 11201</p>
+    </div>
+    <div>
+      <img src="images/prospect-thumb.png" alt="Prospect Lefferts Gardens">
+      <p><strong>Prospect Lefferts Gardens</strong><br>495 Flatbush Avenue, Brooklyn, NY 11225</p>
+    </div>
+  </div>
+</section>
+<footer>
+  <a href="index.html">Home</a> <a href="blog.html">Blog</a> <a href="#">Privacy Policy</a> <a href="#">Terms of Service</a> <a href="contact.html">Contact</a><br>
+  Email: <a href="mailto:Hi@NYBeautySuites.com">Hi@NYBeautySuites.com</a><br>
+  © 2026, NY Beauty Suites
+</footer>
+</body>
+</html>
